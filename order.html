@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order - YourShop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Invitation cards</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Order -->
+  <div class="container py-5">
+    <h2>Your Order</h2>
+    <table class="table table-bordered mt-3">
+      <thead>
+        <tr><th>Product</th><th>Qty</th><th>Price</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sample Product</td><td>1</td><td>100 rs</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><th colspan="2">Total</th><th>100 rs</th></tr>
+      </tfoot>
+    </table>
+
+    <h4>Shipping Details</h4>
+    <form>
+      <div class="mb-3"><input type="text" class="form-control" placeholder="Full Name"></div>
+      <div class="mb-3"><input type="text" class="form-control" placeholder="Address"></div>
+      <div class="mb-3">
+        <select class="form-select">
+          <option>Cash on Delivery</option>
+          <option>Credit Card or Debit card</option>
+        </select>
+      </div>
+      <button class="btn btn-primary">Checkout</button>
+    </form>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3">© 2025 Develop by Ashar Ahmed
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
